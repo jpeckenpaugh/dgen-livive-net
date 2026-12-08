@@ -1,0 +1,12 @@
+[project]
+name = "dgen-livive-net"
+version = "0.1.0"
+description = "Docker + GitHub Actions bake of pre-rendered Kokoro voice lines"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
